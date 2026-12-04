@@ -1,0 +1,38 @@
+{
+  "annual_sections": {
+    "2019": 144,
+    "2025": 144
+  },
+  "annual_sections_with_station_id": {
+    "2019": 143,
+    "2025": 144
+  },
+  "matched_station_keys": 143,
+  "after_2019_base_threshold": 142,
+  "comparable": 140,
+  "spot_checks": [
+    {
+      "station_key": "Western | Blue | Forest Park",
+      "display_name": "Western [Forest Park]",
+      "cta_station_id": "40220",
+      "comparable": true,
+      "recovery_pct": 38.94833687190375,
+      "rank": 6,
+      "in_lowest_five": false
+    }
+  ],
+  "excluded": [
+    {
+      "station_key": "Berwyn | Red | North Side",
+      "cta_station_id": "40340",
+      "recovery_pct": 27.408137512295855,
+      "reason": "Reopened July 20, 2025; partial-year 2025 entries."
+    },
+    {
+      "station_key": "Lawrence | Red | North Side",
+      "cta_station_id": "40770",
+      "recovery_pct": 30.23448937662242,
+      "reason": "Reopened July 20, 2025; partial-year 2025 entries."
+    }
+  ]
+}
