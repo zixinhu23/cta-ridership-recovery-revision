@@ -1,0 +1,145 @@
+station_key,cta_station_id,id_source,station,line,branch,entries_2024,entries_2025
+18th | Pink,40830,CTA GTFS parent station,18th,Pink,,438444,443250
+35-Bronzeville-IIT | Green | South Elevated,41120,CTA GTFS parent station,35-Bronzeville-IIT,Green,South Elevated,314569,394915
+35th/Archer | Orange,40120,CTA GTFS parent station,35th/Archer,Orange,,540177,557867
+43rd | Green | South Elevated,41270,CTA GTFS parent station,43rd,Green,South Elevated,167741,215361
+47th | Green | South Elevated,41080,CTA GTFS parent station,47th,Green,South Elevated,183787,228431
+47th | Red | Dan Ryan,41230,CTA GTFS parent station,47th,Red,Dan Ryan,465526,632907
+51st | Green | South Elevated,40130,CTA GTFS parent station,51st,Green,South Elevated,173884,206207
+54th/Cermak | Pink,40580,CTA GTFS parent station,54th/Cermak,Pink,,510475,502100
+63rd | Red | Dan Ryan,40910,CTA GTFS parent station,63rd,Red,Dan Ryan,446148,576671
+69th | Red | Dan Ryan,40990,CTA GTFS parent station,69th,Red,Dan Ryan,769853,887634
+79th | Red | Dan Ryan,40240,CTA GTFS parent station,79th,Red,Dan Ryan,1017614,1240344
+87th | Red | Dan Ryan,41430,CTA GTFS parent station,87th,Red,Dan Ryan,573440,689288
+95/Dan Ryan | Red | Dan Ryan,40450,CTA GTFS parent station,95/Dan Ryan,Red,Dan Ryan,1448518,1805685
+Adams/Wabash | Loop,40680,CTA GTFS parent station,Adams/Wabash,Loop,,1335052,1456362
+Addison | Blue | O'Hare,41240,CTA GTFS parent station,Addison,Blue,O'Hare,538224,569806
+Addison | Brown,41440,CTA GTFS parent station,Addison,Brown,,373330,407302
+Addison | Red | North Side,41420,CTA GTFS parent station,Addison,Red,North Side,1979053,2090546
+Argyle | Red | North Side,41200,CTA GTFS parent station,Argyle,Red,North Side,902089,826578
+Armitage | Brown,40660,CTA GTFS parent station,Armitage,Brown,,844221,949931
+Ashland | Green | Lake Street,40170,CTA GTFS parent station,Ashland,Green,Lake Street,628077,578568
+Ashland | Orange,41060,CTA GTFS parent station,Ashland,Orange,,353744,364047
+Ashland/63rd | Green | Ashland/63rd Branch,40290,CTA GTFS parent station,Ashland/63rd,Green,Ashland/63rd Branch,191046,227204
+Austin | Blue | Forest Park,40010,CTA GTFS parent station,Austin,Blue,Forest Park,199043,211662
+Austin | Green | Lake Street,41260,CTA GTFS parent station,Austin,Green,Lake Street,300985,304584
+Belmont | Blue | O'Hare,40060,CTA GTFS parent station,Belmont,Blue,O'Hare,1049712,1097141
+Belmont | Red | North Side,41320,CTA GTFS parent station,Belmont,Red,North Side,2299184,2463546
+Berwyn | Red | North Side,40340,CTA GTFS parent station,Berwyn,Red,North Side,0,277796
+Bryn Mawr | Red | North Side,41380,CTA GTFS parent station,Bryn Mawr,Red,North Side,537773,652188
+California | Blue | O'Hare,40570,CTA GTFS parent station,California,Blue,O'Hare,1002276,1125850
+California | Green | Lake Street,41360,CTA GTFS parent station,California,Green,Lake Street,228888,239951
+California | Pink,40440,CTA GTFS parent station,California,Pink,,342322,333506
+Central | Green | Lake Street,40280,CTA GTFS parent station,Central,Green,Lake Street,398019,390225
+Central | Purple | Evanston,41250,CTA GTFS parent station,Central,Purple,Evanston,128058,144108
+Central Park | Pink,40780,CTA GTFS parent station,Central Park,Pink,,247638,239780
+Cermak | Green | South Elevated,41690,CTA GTFS parent station,Cermak,Green,South Elevated,438767,552896
+Cermak-Chinatown | Red | Dan Ryan,41000,CTA GTFS parent station,Cermak-Chinatown,Red,Dan Ryan,1131975,1681754
+Chicago | Blue | O'Hare,41410,CTA GTFS parent station,Chicago,Blue,O'Hare,786573,823504
+Chicago | Brown,40710,CTA GTFS parent station,Chicago,Brown,,1247670,1334169
+Chicago | Red | North Side,41450,CTA GTFS parent station,Chicago,Red,North Side,2510545,2608031
+Cicero | Blue | Forest Park,40970,CTA GTFS parent station,Cicero,Blue,Forest Park,189468,181628
+Cicero | Green | Lake Street,40480,CTA GTFS parent station,Cicero,Green,Lake Street,236560,242139
+Cicero | Pink,40420,CTA GTFS parent station,Cicero,Pink,,293518,258487
+Clark/Division | Red | North Side,40630,CTA GTFS parent station,Clark/Division,Red,North Side,1623086,1734248
+Clark/Lake | Loop,40380,CTA GTFS parent station,Clark/Lake,Loop,,2801486,3202244
+Clinton | Blue | Forest Park,40430,CTA GTFS parent station,Clinton,Blue,Forest Park,567970,659565
+Clinton | Green | Lake Street,41160,CTA GTFS parent station,Clinton,Green,Lake Street,786393,882048
+Conservatory | Green | Lake Street,41670,CTA GTFS parent station,Conservatory,Green,Lake Street,191286,188302
+Cumberland | Blue | O'Hare,40230,CTA GTFS parent station,Cumberland,Blue,O'Hare,662605,717981
+Damen | Blue | O'Hare,40590,CTA GTFS parent station,Damen,Blue,O'Hare,1225439,1411006
+Damen | Brown,40090,CTA GTFS parent station,Damen,Brown,,501839,512459
+Damen | Green | Lake Street,41710,CTA GTFS parent station,Damen,Green,Lake Street,111200,310695
+Damen | Pink,40210,CTA GTFS parent station,Damen,Pink,,359902,380074
+Davis | Purple | Evanston,40050,CTA GTFS parent station,Davis,Purple,Evanston,556281,625696
+Dempster | Purple | Evanston,40690,CTA GTFS parent station,Dempster,Purple,Evanston,147158,160647
+Dempster-Skokie | Yellow,40140,CTA GTFS parent station,Dempster-Skokie,Yellow,,261773,295997
+Diversey | Brown,40530,CTA GTFS parent station,Diversey,Brown,,961455,1060580
+Division | Blue | O'Hare,40320,CTA GTFS parent station,Division,Blue,O'Hare,1193199,1288958
+East 63rd-Cottage Grove | Green | East 63rd Branch,40720,CTA GTFS parent station,East 63rd-Cottage Grove,Green,East 63rd Branch,189282,237706
+Forest Park | Blue | Forest Park,40390,CTA GTFS parent station,Forest Park,Blue,Forest Park,378293,371266
+Foster | Purple | Evanston,40520,CTA GTFS parent station,Foster,Purple,Evanston,135441,145144
+Francisco | Brown,40870,CTA GTFS parent station,Francisco,Brown,,287317,300153
+Fullerton | Red | North Side,41220,CTA GTFS parent station,Fullerton,Red,North Side,2508533,2548433
+Garfield | Green | South Elevated,40510,CTA GTFS parent station,Garfield,Green,South Elevated,219864,278924
+Garfield | Red | Dan Ryan,41170,CTA GTFS parent station,Garfield,Red,Dan Ryan,562623,708462
+Grand | Blue | O'Hare,40490,CTA GTFS parent station,Grand,Blue,O'Hare,664029,823229
+Grand | Red | North Side,40330,CTA GTFS parent station,Grand,Red,North Side,2194888,2287080
+Granville | Red | North Side,40760,CTA GTFS parent station,Granville,Red,North Side,756637,787021
+Halsted | Green | Ashland/63rd Branch,40940,CTA GTFS parent station,Halsted,Green,Ashland/63rd Branch,100313,121652
+Halsted | Orange,41130,CTA GTFS parent station,Halsted,Orange,,526438,534635
+Harlem | Blue | Forest Park,40980,CTA GTFS parent station,Harlem,Blue,Forest Park,122101,119206
+Harlem | Blue | O'Hare,40750,CTA GTFS parent station,Harlem,Blue,O'Hare,466558,489923
+Harlem | Green | Lake Street,40020,CTA GTFS parent station,Harlem,Green,Lake Street,652039,704657
+Harold Washington Library | Loop,40850,CTA GTFS parent station,Harold Washington Library,Loop,,778953,784433
+Harrison | Red | State Street Subway,41490,CTA GTFS parent station,Harrison,Red,State Street Subway,808759,847379
+Howard | Red | North Side,40900,CTA GTFS parent station,Howard,Red,North Side,1037311,1063673
+Indiana | Green | South Elevated,40300,CTA GTFS parent station,Indiana,Green,South Elevated,125221,159072
+Irving Park | Blue | O'Hare,40550,CTA GTFS parent station,Irving Park,Blue,O'Hare,812302,876492
+Irving Park | Brown,41460,CTA GTFS parent station,Irving Park,Brown,,508676,544469
+Jackson | Blue | Dearborn Subway,40070,CTA GTFS parent station,Jackson,Blue,Dearborn Subway,1090452,1300608
+Jackson | Red | State Street Subway,40560,CTA GTFS parent station,Jackson,Red,State Street Subway,1278097,1374646
+Jarvis | Red | North Side,41190,CTA GTFS parent station,Jarvis,Red,North Side,335843,349819
+Jefferson Park | Blue | O'Hare,41280,CTA GTFS parent station,Jefferson Park,Blue,O'Hare,1393613,1442977
+Kedzie | Brown,41180,CTA GTFS parent station,Kedzie,Brown,,414295,429953
+Kedzie | Green | Lake Street,41070,CTA GTFS parent station,Kedzie,Green,Lake Street,220209,231988
+Kedzie | Orange,41150,CTA GTFS parent station,Kedzie,Orange,,686523,700033
+Kedzie | Pink,41040,CTA GTFS parent station,Kedzie,Pink,,270234,264779
+Kedzie-Homan | Blue | Forest Park,40250,CTA GTFS parent station,Kedzie-Homan,Blue,Forest Park,289287,269354
+Kimball | Brown,41290,CTA GTFS parent station,Kimball,Brown,,859909,835538
+King Drive | Green | East 63rd Branch,41140,CTA GTFS parent station,King Drive,Green,East 63rd Branch,85631,108938
+Kostner | Pink,40600,CTA GTFS parent station,Kostner,Pink,,95598,91181
+LaSalle | Blue | Dearborn Subway,41340,CTA GTFS parent station,LaSalle,Blue,Dearborn Subway,540910,559402
+LaSalle/Van Buren | Loop,40160,CTA GTFS parent station,LaSalle/Van Buren,Loop,,481723,551847
+Lake | Red | State Street Subway,41660,CTA GTFS parent station,Lake,Red,State Street Subway,3402145,3595197
+Laramie | Green | Lake Street,40700,CTA GTFS parent station,Laramie,Green,Lake Street,202472,200724
+Lawrence | Red | North Side,40770,CTA GTFS parent station,Lawrence,Red,North Side,0,294906
+Linden | Purple | Evanston,41050,CTA GTFS parent station,Linden,Purple,Evanston,171570,183873
+Logan Square | Blue | O'Hare,41020,CTA GTFS parent station,Logan Square,Blue,O'Hare,1313958,1504853
+Loyola | Red | North Side,41300,CTA GTFS parent station,Loyola,Red,North Side,1071488,1100006
+Main | Purple | Evanston,40270,CTA GTFS parent station,Main,Purple,Evanston,191570,214987
+Medical Center | Blue | Forest Park,40810,CTA GTFS parent station,Medical Center,Blue,Forest Park,413641,444886
+Merchandise Mart | Brown,40460,CTA GTFS parent station,Merchandise Mart,Brown,,1182954,1328775
+Midway Airport | Orange,40930,CTA GTFS parent station,Midway Airport,Orange,,1599477,1618226
+Monroe | Blue | Dearborn Subway,40790,CTA GTFS parent station,Monroe,Blue,Dearborn Subway,1103491,1130903
+Monroe | Red | State Street Subway,41090,CTA GTFS parent station,Monroe,Red,State Street Subway,1248238,1320475
+Montrose | Blue | O'Hare,41330,CTA GTFS parent station,Montrose,Blue,O'Hare,487000,528457
+Montrose | Brown,41500,CTA GTFS parent station,Montrose,Brown,,445332,466150
+Morgan | Green | Lake Street,41510,CTA GTFS parent station,Morgan,Green,Lake Street,1106393,1305911
+Morse | Red | North Side,40100,CTA GTFS parent station,Morse,Red,North Side,827039,871372
+North/Clybourn | Red | North Side,40650,CTA GTFS parent station,North/Clybourn,Red,North Side,1060041,1098440
+Noyes | Purple | Evanston,40400,CTA GTFS parent station,Noyes,Purple,Evanston,163188,176124
+O'Hare Airport | Blue | O'Hare,40890,CTA GTFS parent station,O'Hare Airport,Blue,O'Hare,3131064,3313419
+Oak Park | Blue | Forest Park,40180,CTA GTFS parent station,Oak Park,Blue,Forest Park,170304,179081
+Oak Park | Green | Lake Street,41350,CTA GTFS parent station,Oak Park,Green,Lake Street,243899,269763
+Oakton | Yellow,41680,CTA GTFS parent station,Oakton,Yellow,,135013,146112
+Paulina | Brown,41310,CTA GTFS parent station,Paulina,Brown,,527041,542278
+Polk | Pink,41030,CTA GTFS parent station,Polk,Pink,,647638,680411
+Pulaski | Blue | Forest Park,40920,CTA GTFS parent station,Pulaski,Blue,Forest Park,224022,204102
+Pulaski | Green | Lake Street,40030,CTA GTFS parent station,Pulaski,Green,Lake Street,283758,292367
+Pulaski | Orange,40960,CTA GTFS parent station,Pulaski,Orange,,941912,970584
+Pulaski | Pink,40150,CTA GTFS parent station,Pulaski,Pink,,245081,232628
+Quincy/Wells | Loop,40040,CTA GTFS parent station,Quincy/Wells,Loop,,1338623,1503868
+Racine | Blue | Forest Park,40470,CTA GTFS parent station,Racine,Blue,Forest Park,217531,227671
+Ridgeland | Green | Lake Street,40610,CTA GTFS parent station,Ridgeland,Green,Lake Street,210164,235394
+Rockwell | Brown,41010,CTA GTFS parent station,Rockwell,Brown,,306999,324660
+Roosevelt | Red | State Street Subway,41400,CTA GTFS parent station,Roosevelt,Red,State Street Subway,2387022,2437456
+Rosemont | Blue | O'Hare,40820,CTA GTFS parent station,Rosemont,Blue,O'Hare,1242507,1253057
+Sedgwick | Brown,40800,CTA GTFS parent station,Sedgwick,Brown,,816815,852239
+Sheridan | Red | North Side,40080,CTA GTFS parent station,Sheridan,Red,North Side,850053,888685
+South Boulevard | Purple | Evanston,40840,CTA GTFS parent station,South Boulevard,Purple,Evanston,119837,126430
+Southport | Brown,40360,CTA GTFS parent station,Southport,Brown,,695137,751549
+Sox-35th | Red | Dan Ryan,40190,CTA GTFS parent station,Sox-35th,Red,Dan Ryan,772390,1052978
+State/Lake | Loop,40260,CTA station page,State/Lake,Loop,,2567516,2667263
+Thorndale | Red | North Side,40880,CTA GTFS parent station,Thorndale,Red,North Side,602993,592449
+UIC-Halsted | Blue | Forest Park,40350,CTA GTFS parent station,UIC-Halsted,Blue,Forest Park,1010950,1172124
+Washington | Blue | Dearborn Subway,40370,CTA GTFS parent station,Washington,Blue,Dearborn Subway,2359565,2531556
+Washington/Wabash | Loop,41700,CTA GTFS parent station,Washington/Wabash,Loop,,2104434,2255225
+Washington/Wells | Loop,40730,CTA GTFS parent station,Washington/Wells,Loop,,1267269,1453146
+Wellington | Brown,41210,CTA GTFS parent station,Wellington,Brown,,560853,600625
+Western | Blue | Forest Park,40220,CTA GTFS parent station,Western,Blue,Forest Park,200073,192619
+Western | Blue | O'Hare,40670,CTA GTFS parent station,Western,Blue,O'Hare,1004555,1117640
+Western | Brown,41480,CTA GTFS parent station,Western,Brown,,665090,661837
+Western | Orange,40310,CTA GTFS parent station,Western,Orange,,738636,761015
+Western | Pink,40740,CTA GTFS parent station,Western,Pink,,281312,274238
+Wilson | Red | North Side,40540,CTA GTFS parent station,Wilson,Red,North Side,1764166,1652028
