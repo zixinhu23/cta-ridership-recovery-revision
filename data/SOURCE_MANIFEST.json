@@ -1,0 +1,46 @@
+{
+  "python_version": "3.14.6",
+  "sources": [
+    {
+      "year": 2019,
+      "path": "data/raw/2019_Annual_Ridership_Report.pdf",
+      "url": "https://www.transitchicago.com/assets/1/6/2019_Annual_Ridership_Report.pdf",
+      "bytes": 216258,
+      "sha256": "7B794A3ED4C0584D1EE0DAD34608C5E59BBD722628D3C2B9527E88EADA131D36"
+    },
+    {
+      "year": 2025,
+      "path": "data/raw/2025_Annual_Ridership_Report.pdf",
+      "url": "https://www.transitchicago.com/assets/1/6/2025_Annual_Ridership_Report.pdf",
+      "bytes": 1780293,
+      "sha256": "20F4ED79F00EBE2DE40191EA1DE00CA5B88B56606C18A6051713185A314347D4"
+    }
+  ],
+  "processed": [
+    {
+      "path": "data/processed/cta_station_entries_2019.csv",
+      "sha256": "7630989BF78E2E5391FC12E36663794D3209EA460E97B4B4E04EF42518794BF4"
+    },
+    {
+      "path": "data/processed/cta_station_entries_2025.csv",
+      "sha256": "E37D8C2ED3A3142FAF4A4D1C1361510987F2C4AA3AB716D98A70BD45A3177BD4"
+    },
+    {
+      "path": "data/processed/cta_station_recovery.csv",
+      "sha256": "879F983A6D99446F3BC32215A66F4E7A17682DE227B148276F2CEEE3424DDFB4"
+    },
+    {
+      "path": "data/processed/cta_pipeline_audit.json",
+      "sha256": "A0DBDA479DD24A798746052836A924E94235CCF3ED5B585C981685771DA5AE1D"
+    }
+  ],
+  "reference": [
+    {
+      "path": "data/reference/cta_station_ids.csv",
+      "url": "https://www.transitchicago.com/downloads/sch_data/google_transit.zip",
+      "supplemental_url": "https://www.transitchicago.com/station/stlk/",
+      "bytes": 8276,
+      "sha256": "02198723373820AFE6CB3859029F18134A68BF1E1971CAC92188AC78175B1F1C"
+    }
+  ]
+}
